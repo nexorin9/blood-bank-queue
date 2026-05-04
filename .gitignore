@@ -1,0 +1,27 @@
+# Environment
+.env
+venv/
+.venv/
+
+# Data and logs
+data/
+logs/
+*.log
+
+# Build and dist
+dist/
+build/
+*.exe
+
+# Cache
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+
+# Project specific
+score.json
+*.tmp
+*.temp

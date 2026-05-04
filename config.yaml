@@ -1,0 +1,43 @@
+# 输血科血液缓冲库存排队论计算器配置文件
+# 配置文件路径: ~/.blood-bank-queue/config.yaml 或当前目录 config.yaml
+
+# 排队论参数
+queue:
+  # 到达率 (患者/小时)
+  arrival-rate: 4.0
+  # 服务率 (患者/小时/窗口)
+  service-rate: 1.0
+  # 服务窗口数量
+  servers: 3
+
+# 血液有效期参数
+blood:
+  # 血液有效期天数
+  validity-days: 35
+  # 血型库存初始配置路径
+  inventory-file: "data/sample_inventory.json"
+
+# 缓冲库存计算参数
+buffer:
+  # 安全因子 (用于安全库存计算)
+  safety-factor: 1.65
+  # 目标服务水平 (0-1)
+  service-level: 0.95
+  # 蒙特卡洛模拟次数
+  monte-carlo-runs: 1000
+
+# 日志配置
+log:
+  # 日志级别: debug, info, warn, error
+  level: "info"
+  # 日志格式: text, json
+  format: "text"
+
+# 输出配置
+output:
+  # 默认输出格式: text, json, table
+  format: "text"
+  # 是否显示ASCII可视化
+  visual: true
+  # 进度条显示
+  progress: true

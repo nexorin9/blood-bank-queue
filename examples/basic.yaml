@@ -1,0 +1,17 @@
+# 基础配置示例
+# 输血科日常配置
+
+# 排队论参数
+arrival-rate: 4.0    # 到达率：4人/小时
+service-rate: 1.0    # 服务率：1人/小时/窗口
+servers: 3           # 窗口数：3个
+
+# 血液有效期
+validity-days: 35     # 血液有效期：35天
+
+# 缓冲库存配置
+safety-factor: 0.3    # 安全因子
+service-level: 0.95  # 目标服务水平
+
+# 日志配置
+log-level: info       # 日志级别

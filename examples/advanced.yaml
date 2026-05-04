@@ -1,0 +1,23 @@
+# 高级配置示例
+# 大型医院输血科配置
+
+# 排队论参数 - 高峰期配置
+arrival-rate: 8.0     # 到达率：8人/小时（高峰期）
+service-rate: 1.5     # 服务率：1.5人/小时/窗口
+servers: 5            # 窗口数：5个
+
+# 血液有效期
+validity-days: 35     # 红细胞有效期：35天
+
+# 缓冲库存配置
+safety-factor: 0.5    # 安全因子（提高安全库存）
+service-level: 0.98  # 目标服务水平：98%
+
+# Monte Carlo 模拟配置
+monte-carlo-runs: 2000 # 模拟次数
+
+# 输出配置
+log-level: debug      # 日志级别
+output: json          # 输出格式
+visual: true          # 启用可视化
+progress: true        # 显示进度条
